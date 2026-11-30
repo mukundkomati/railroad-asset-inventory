@@ -18,8 +18,6 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 DEFAULT_SERVICE_URL = (
-    "https://services9.arcgis.com/9oDT7ErWemWCzvY7/arcgis/rest/services/"
-    "Virginia_Passenger_Rail_Stations/FeatureServer"
 )
 
 
